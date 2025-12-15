@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2D 戴森球计划 - 原型 v0.1</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <header>
+            <h1>2D 戴森球计划</h1>
+            <div id="resources">
+                <span id="energy-display">⚡ 能量: 0 J</span>
+                <span id="iron-display">⛏️ 铁矿: 0</span>
+            </div>
+        </header>
+
+        <main>
+            <div id="game-layout">
+                <div id="canvas-container">
+                    <canvas id="game-canvas" width="1024" height="576"></canvas>
+                </div>
+                
+                <div id="sidebar">
+                    <section id="controls">
+                        <button id="mine-btn">手动采集铁矿</button>
+                    </section>
+
+                    <section id="buildings-panel">
+                        <!-- <h2>建筑建造</h2> -->
+                        <div class="building-controls">
+                            <button id="build-wind-turbine-btn">
+                                风力发电机<br>
+                                <small>10 铁矿</small>
+                            </button>
+                            <button id="build-miner-btn">
+                                采矿机<br>
+                                <small>10 铁矿</small>
+                            </button>
+                            <button id="build-belt-btn">
+                                传送带<br>
+                                <small>1 铁矿 (拖拽)</small>
+                            </button>
+                            <button id="build-inserter-btn">
+                                机械爪<br>
+                                <small>5 铁矿</small>
+                            </button>
+                            <button id="build-storage-btn">
+                                存储箱<br>
+                                <small>20 铁矿</small>
+                            </button>
+                            <button id="build-assembler-btn">
+                                制造台<br>
+                                <small>50 铁矿</small>
+                            </button>
+                            <button id="delete-btn" style="background-color: #8b0000;">
+                                拆除模式<br>
+                                <small>点击建筑拆除</small>
+                            </button>
+                        </div>
+                        <div id="selection-info" style="margin-top: 10px; color: #aaa;">
+                            当前选择: 无
+                        </div>
+                    </section>
+                </div>
+            </div>
+            
+            <section id="log-area">
+                <div id="game-log">系统启动... 降落至目标星球表面。</div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/game.js"></script>
+</body>
+</html>
